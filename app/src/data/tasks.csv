@@ -1,0 +1,11 @@
+title,completed,userId
+Finalizar documentación del proyecto,false,1
+Revisar errores en login,false,1
+Actualizar dependencias del backend,true,2
+Preparar reunión con el equipo,false,2
+Configurar Docker Compose,true,3
+Escribir pruebas unitarias,false,3
+Optimizar consultas SQL,true,4
+Crear endpoint de registro,false,4
+Probar API con Postman,true,5
+Refactorizar middlewares,false,5
